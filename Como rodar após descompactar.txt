@@ -1,0 +1,9 @@
+# 1. Subir PostgreSQL e LiveKit
+docker compose up -d
+
+# 2. Restaurar e rodar o backend .NET 10
+cd AulaOnline.Backend
+dotnet restore
+dotnet ef migrations add InitialCreate --project src/AulaOnline.Infrastructure --startup-project src/AulaOnline.Api
+dotnet ef database update --project src/AulaOnline.Infrastructure --startup-project src/AulaOnline.Api
+dotnet run --project src/AulaOnline.Api

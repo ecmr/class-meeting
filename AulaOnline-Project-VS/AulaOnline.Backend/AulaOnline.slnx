@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AulaOnline.Domain/AulaOnline.Domain.csproj" />
+    <Project Path="src/AulaOnline.Application/AulaOnline.Application.csproj" />
+    <Project Path="src/AulaOnline.Infrastructure/AulaOnline.Infrastructure.csproj" />
+    <Project Path="src/AulaOnline.Api/AulaOnline.Api.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="../aula-online-frontend/aula-online-frontend.esproj" />
+  </Folder>
+  <Folder Name="/infra/">
+    <File Path="../docker-compose.yml" />
+  </Folder>
+</Solution>

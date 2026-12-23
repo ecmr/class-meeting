@@ -1,0 +1,15 @@
+{
+  "name": "aula-online-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/common": "^19.0.0",
+    "@angular/core": "^19.0.0",
+    "@angular/router": "^19.0.0",
+    "@microsoft/signalr": "^8.0.7",
+    "livekit-client": "^2.9.0"
+  }
+}
