@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="AulaOnline.Backend/src/AulaOnline.Domain/AulaOnline.Domain.csproj" />
+    <Project Path="AulaOnline.Backend/src/AulaOnline.Application/AulaOnline.Application.csproj" />
+    <Project Path="AulaOnline.Backend/src/AulaOnline.Infrastructure/AulaOnline.Infrastructure.csproj" />
+    <Project Path="AulaOnline.Backend/src/AulaOnline.Api/AulaOnline.Api.csproj" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="aula-online-frontend/aula-online-frontend.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/infra/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+</Solution>
